@@ -1,6 +1,6 @@
 ## hey
 
-student - shitty web dev - 
+student - beginner web dev & designer - 
 expect messy code and weird experiments
 
 👍
