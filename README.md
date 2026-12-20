@@ -1,6 +1,6 @@
 ## hey
 
-student - beginner web dev & designer - 
+student - dev & designer - 
 expect messy code and weird experiments
 
 👍
